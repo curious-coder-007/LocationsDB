@@ -1,0 +1,150 @@
+{
+ "before": {
+  "cities": 202513,
+  "countries": 213,
+  "cities_with_arabic": 876
+ },
+ "wikidata_items": 63363,
+ "wikidata_countries_fetched": 199,
+ "arabic_names_filled_on_existing_rows": 3869,
+ "cities_added": 12661,
+ "cities_added_with_arabic": 3389,
+ "cities_skipped": {
+  "already covered (existing row within 2 km)": 8111,
+  "same name exists elsewhere in country": 1442,
+  "non-latin/odd name": 760
+ },
+ "countries_added": [
+  [
+   "AN",
+   "Netherlands Antilles",
+   "جزر الأنتيل الهولندية",
+   "NA"
+  ],
+  [
+   "AX",
+   "Åland",
+   "جزر أولاند",
+   "EU"
+  ],
+  [
+   "CW",
+   "Curaçao",
+   "كوراساو",
+   "NA"
+  ],
+  [
+   "DJ",
+   "Djibouti",
+   "جيبوتي",
+   "AF"
+  ],
+  [
+   "EH",
+   "Western Sahara",
+   "الصحراء الغربية",
+   "AF"
+  ],
+  [
+   "GG",
+   "Guernsey",
+   "غيرنزي",
+   "EU"
+  ],
+  [
+   "HN",
+   "Honduras",
+   "هندوراس",
+   "NA"
+  ],
+  [
+   "KP",
+   "North Korea",
+   "كوريا الشمالية",
+   "AS"
+  ],
+  [
+   "MM",
+   "Myanmar",
+   "ميانمار",
+   "AS"
+  ],
+  [
+   "MO",
+   "Macau",
+   "ماكاو",
+   "AS"
+  ],
+  [
+   "MP",
+   "Northern Mariana Islands",
+   "جزر ماريانا الشمالية",
+   "OC"
+  ],
+  [
+   "NG",
+   "Nigeria",
+   "نيجيريا",
+   "AF"
+  ],
+  [
+   "PY",
+   "Paraguay",
+   "باراغواي",
+   "SA"
+  ],
+  [
+   "SS",
+   "South Sudan",
+   "جنوب السودان",
+   "AF"
+  ],
+  [
+   "SX",
+   "Sint Maarten",
+   "سينت مارتن",
+   "NA"
+  ],
+  [
+   "TC",
+   "Turks and Caicos Islands",
+   "جزر توركس وكيكوس",
+   "NA"
+  ],
+  [
+   "TL",
+   "Timor-Leste",
+   "تيمور الشرقية",
+   "AS"
+  ],
+  [
+   "UA",
+   "Ukraine",
+   "أوكرانيا",
+   "EU"
+  ],
+  [
+   "UG",
+   "Uganda",
+   "أوغندا",
+   "AF"
+  ],
+  [
+   "XK",
+   "Kosovo",
+   "كوسوفو",
+   "EU"
+  ],
+  [
+   "YT",
+   "Mayotte",
+   "مايوت",
+   "AF"
+  ]
+ ],
+ "after": {
+  "cities": 215174,
+  "countries": 234,
+  "cities_with_arabic": 8134
+ }
+}

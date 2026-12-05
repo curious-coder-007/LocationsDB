@@ -1,0 +1,1384 @@
+country,city_a,city_b,km,locId_a,locId_b
+AE,Ras Al Khaima,Ras Al Khaimah,0.0,49,50
+AE,Khor Fakkan,Khorfakan,0.0,46,47
+AF,Kandahar,Kandhar,0.65,67,68
+AF,Kandahar,Kandhar,0.0,67,69
+AG,Saint John,Saint John's,0.0,100,101
+AL,Fushë Kruja,Fushë-krujë,0.0,120,121
+AR,Adelia Marيa,Adelia María,2.67,302,203131
+AR,Las Termas De Rيo Hondo,Termas De Rيo Hondo,0.0,901,1379
+AR,La Paternal,Paternal,0.0,858,1106
+AR,Calafate,El Calafate,0.0,440,620
+AR,Carril,El Carril,2.71,472,203051
+AR,Chazَn,Chazón,2.55,512,203533
+AR,Cipolleti,Cipolletti,0.0,524,525
+AR,El Palomar,Palomar,0.0,628,1095
+AR,Federaciَn,Federación,2.45,671,203019
+AR,Oliva,Olivia,0.0,1076,1078
+AR,Rيo Colorado,Río Colorado,2.89,1217,203037
+AR,Rيo Turbio,Río Turbio,2.52,1226,203073
+AR,San Gerَnimo,San Jerَnimo,0.0,1276,1286
+AR,Villa De Las Rosas,Villa Las Rosas,0.0,1458,1486
+AT,Saalfelden,Salfelden,0.0,6205,6221
+AT,Altmuenster,Altmünster,0.0,1677,1678
+AT,Bockfliess,Bockflieك,0.0,1970,1971
+AT,Bachmaning,Bachmanning,0.0,1842,1843
+AT,Bad Deutsch-altenburg,Deutsch Altenburg,0.0,1846,2129
+AT,Bad Eisenkappel,Eisenkappel,0.0,1847,2376
+AT,Bad Kleinkirchheim,Kleinkirchheim,0.0,1855,3982
+AT,Bad Radkersburg,Radkersburg,0.0,1857,5855
+AT,Goetzendorf,Gِtzendorf,0.0,2901,3195
+AT,Uebersaxen,ـbersaxen,0.0,7193,8001
+AT,Hinterlibitsch,Unterlibitsch,1.85,3441,7301
+AT,Mariatal,Mariathal,0.0,4646,4647
+AT,Michelbach,Michlbach,0.0,4741,4749
+AT,Steyer,Steyr,0.0,6837,6838
+AT,Rotenturm,Rothenthurm,0.0,6145,6149
+AT,Thaling,Thalling,0.0,7030,7033
+AT,Goertschach,Gِrtschach,0.0,2900,3178
+AT,Gratz,Graz,0.0,2975,2977
+AT,Grosslobming,Groكlobming,0.0,3031,3073
+AT,Gurtschitschach,Ratschitschach,1.27,3148,5936
+AT,Neupurkersdorf,Purkersdorf,2.48,5010,5788
+AT,Hoersching,Hِrsching,0.0,3502,3627
+AT,Hof Am Leithaberge,Hof Am Leithagebirge,0.0,3504,3505
+AT,Koettmannsdorf,Kِttmannsdorf,0.0,4055,4230
+AT,Lausa,Laussa,0.0,4344,4345
+AT,Markt,Marktl,0.0,4654,4659
+AT,Mayerhof,Mayerhofer,0.0,4699,4701
+AT,Mayerhofer,Mayrhofer,0.0,4701,4709
+AT,Muenchendorf,Münchendorf,0.0,4849,4879
+AT,Voelkermarkt,Vِlkermarkt,0.0,7445,7490
+AT,Poitschach,Powirtschach,1.27,5690,5713
+AT,Rietzlern,Riezlern,0.0,6073,6074
+AT,Waitzendorf,Witzendorf,2.22,7522,7819
+AU,Bayfield,Byfield,0.0,8290,8769
+AU,Kilcare,Killcare,0.0,10275,10285
+AU,Norahville,Noraville,0.0,11269,11270
+AU,Pendle Hill,Pendle Hills,0.0,11473,11474
+AU,Ipswich,Ipswitch,0.0,10101,10102
+AU,Maclean's Ridges,Mcleans Ridges,0.0,10641,10762
+AU,Morisset,Morrisset,0.0,10966,10972
+AU,Morumbateman,Murrumbateman,0.0,10977,11113
+AU,Naneella,Nanneella,0.0,11151,11152
+AU,Navigator,Navigators,0.0,11188,11189
+AU,Oakey,Oaky,0.0,11347,11357
+AU,Wombye,Woombye,0.0,12824,12885
+AU,Porongorup,Porongurup,0.0,11568,11569
+AU,Quaama,Quaamaa,0.0,11644,11645
+AU,Tandara,Tandarra,0.0,12177,12178
+AU,Victor Harbor,Victor Harbour,0.0,12518,12519
+BE,Brussel,Brussels,0.0,13803,13804
+BE,Tessenderlo,Tessenderloo,0.0,15573,15574
+BE,Linde,Linden,0.0,14706,14707
+BE,Buizingen,Huizingen,2.99,13813,14456
+BE,Vilvoorde,Vilvorde,0.0,15714,15715
+BE,Grobbendonck,Grobbendonk,0.0,14243,14244
+BE,Heverle,Heverlee,0.0,14387,14388
+BE,Houtem,Houthem,0.0,14442,14445
+BE,Laeken,Laken,0.0,14618,14623
+BE,Schaarbeek,Schaerbeek,0.0,15385,15386
+BE,Moorseele,Moorsele,0.0,14934,14936
+BE,Limbourg,Limburg,0.0,14701,14702
+BE,Melsbroeck,Melsbroek,0.0,14859,14860
+BE,Middelbourg,Middelburg,0.0,14888,14889
+BE,Molembaix,Molenbaix,0.0,14904,14905
+BE,Tervueren,Tervuren,0.0,15570,15571
+BE,Westerlo,Westerloo,0.0,15842,15843
+BG,Asenovgrad,Assenovgrad,0.0,16001,16002
+BG,Cepelare,Chepelare,0.0,16065,16069
+BG,Chirpan,Cirpan,0.0,16078,16079
+BG,Dobric,Dobrich,0.0,16092,16093
+BG,Dobrich,Dobritch,0.0,16093,16095
+BG,Dolen Chiflik,Dolni Chiflik,0.0,16096,16104
+BG,Godec,Godech,0.0,16136,16137
+BG,Hisar,Hissar,0.0,16152,16153
+BG,Kardzhali,Kurdzhali,0.0,16176,16225
+BG,Kaspican,Kaspichan,2.29,16180,16181
+BG,Kjustendil,Kyustendil,0.0,16194,16227
+BG,Krichim,Kricim,0.0,16215,16216
+BG,Lovec,Lovech,0.0,16238,16239
+BG,Momchilgrad,Momcilgrad,0.0,16268,16269
+BG,Nesebar,Nessebar,0.0,16276,16277
+BG,Oborischte,Oborishte,0.0,16287,16288
+BG,Panagiuriste,Panagjuriste,0.0,16295,16296
+BG,Panagiuriste,Panagyurishte,0.0,16295,16297
+BG,Panagjuriste,Panagyurishte,0.0,16296,16297
+BG,Pazardjik,Pazardzik,0.0,16302,16304
+BG,Pazardzhik,Pazardzik,0.0,16303,16304
+BG,Peshtera,Pestera,0.0,16309,16310
+BG,Petric,Petrich,0.0,16311,16312
+BG,Rabevo,Vrabevo,0.0,16336,16478
+BG,Shumen,Sumen,0.0,16384,16421
+BG,Slivnitsa,Slivnitza,0.0,16396,16397
+BG,Svishtov,Svistov,0.0,16428,16429
+BG,Targovishte,Turgovishte,0.0,16432,16449
+BG,Voivodinovo,Vojvodinovo,0.0,16476,16477
+BH,Al Markh,Markh,0.0,16496,16530
+BH,Jamra,Jamrah,0.0,16515,16516
+BH,Al Jasrah,Jasra,0.0,16495,16520
+BH,Al Muharraq,Muharraq,0.0,16497,16531
+BH,Janabiya,Janabiyah,0.0,16517,16518
+BN,Kampong Beribi,Kampong Bibit,1.85,16581,16582
+BR,Brasَpolis,Brazَpolis,0.0,17025,17028
+BR,Cataguases,Cataguazes,0.0,17266,17267
+BR,Cuiabل,Cuiabá,2.01,17428,204504
+BR,Divinَpolis,Divinópolis,2.09,17471,204517
+BR,Guaianases,Guaianazes,0.0,17656,17657
+BR,Joinvile,Joinville,0.0,18024,18025
+BR,Marabل,Marabá,2.11,18182,204515
+BR,Maringل,Maringá,2.45,18211,204508
+BR,Mogi Das Cruzes,Moji Das Cruzes,0.0,18275,18278
+BR,Mogi-guaçu,Moji-guaçu,0.0,18276,18279
+BR,Mogi-mirim,Moji-mirim,0.0,18277,18280
+BR,Sمo José,São José,2.99,19168,204514
+BR,Pinheiro,Pinheiros,0.0,18621,18625
+BR,Ribeirمo Das Neves,Ribeirão das Neves,2.28,18817,204512
+BR,Sمo José Do Rio Prêto,São José do Rio Preto,2.27,19186,204507
+BR,Santa Barbara D'oeste,Santa Bلrbara D'oeste,0.0,18932,18936
+BR,Santa Barbara D'oeste,Santa Bلrbara Do Oeste,0.0,18932,18937
+BR,Santa Bلrbara D'oeste,Santa Bلrbara Do Oeste,0.0,18936,18937
+BR,Sمo José Dos Pinhais,São José dos Pinhais,2.31,19188,204510
+BR,Sمo Mateus,São Mateus,2.16,19221,204530
+BR,Teresَpolis,Teresópolis,2.98,19314,204522
+BR,Vitَria Da Conquista,Vitória da Conquista,2.12,19477,204509
+BY,Shumilina,Shumilino,0.0,19786,19787
+BY,Zhlobin,Zlobin,0.0,19842,19845
+CA,Abbotsford,Abbottsford,0.0,19875,19876
+CA,Ancienne Lorette,L'ancienne Lorette,0.0,19932,21209
+CA,Beachberg,Beachburg,0.0,20045,20046
+CA,Bellevue,Bellvue,0.0,20082,20085
+CA,Côte-sainte-catherine,Sainte-catherine,0.0,20512,22323
+CA,Fort Vermilion,Fort Vermillion,0.0,20793,20794
+CA,Fort Vermilion,North Vermilion,1.94,20793,21723
+CA,Ile Verte,Isle-verte,0.0,21085,21116
+CA,Ile Verte,L'isle-verte,0.0,21085,21217
+CA,Isle-verte,L'isle-verte,0.0,21116,21217
+CA,Kimberley,Kimberly,0.0,21174,21175
+CA,L'original,L'orignal,0.0,21218,21219
+CA,Masset,Massett,0.0,21468,21469
+CA,Mont-royal,Mount-royal,0.0,21576,21616
+CA,New Port Conner,Newport Corner,0.0,21671,21688
+CA,Point Claire,Pointe-claire,0.0,21878,21885
+CA,Saint Ann,Saint Anns,0.0,22142,22143
+CA,Saint Catharines,Saint Catherines,0.0,22150,22151
+CA,Saint Romald,Saint-romuald,0.0,22188,22296
+CA,Saint Walberg,Saint Walburg,0.0,22194,22195
+CA,Sherbrook,Sherbrooke,0.0,22417,22419
+CA,Tillsonburg,Tilsonburg,0.0,22626,22627
+CH,Heerbrugg,Heerbrugge,0.0,23706,23707
+CH,Baillaigues,Ballaigues,0.0,23055,23058
+CH,Birmensdorf,Birmenstorf,0.0,23128,23129
+CH,Bouveret,Le Bouveret,0.0,23166,23920
+CH,Grand-saconnex,Le Grand-saconnex,0.0,23643,23925
+CH,Krauchtal,Krauchthal,0.0,23842,23843
+CH,Laeufelfingen,Lنufelfingen,0.0,23893,24012
+CH,Lansch,Lantsch,0.0,23905,23906
+CH,Saint Gallen,Saint-gall,0.0,24463,24469
+CH,Saint Gallen,Sankt Gallen,0.0,24463,24497
+CH,Turbental,Turbenthal,0.0,24719,24720
+CH,Unterنegeri,Unterنgeri,0.0,24748,24749
+CI,Abidjan,Abijan,0.0,24961,24962
+CL,Barnechea,Lo Barnechea,0.0,25018,25129
+CN,Changtu,Chantu,0.0,25642,25658
+CN,Damin,Daming,0.0,25863,25864
+CN,Fengyang,Fenyang,0.0,26218,26225
+CN,Gaolin,Gaoling,0.0,26311,26312
+CN,Iyang,Yiyang,0.0,26935,29887
+CN,Jingsheng,Jinsheng,0.0,27165,27215
+CN,Puyan,Puyang,0.0,28141,28143
+CN,Liuan,Luan,0.0,27619,27740
+CN,Minghang,Minhang,0.0,27900,27920
+CN,Shangnan,Shannan,0.0,28452,28487
+CN,Tianjin,Tianjing,0.0,28913,28914
+CN,Yongchang,Yongchuan,0.0,29897,29901
+CO,El Poblado,Poblado,0.0,30566,30755
+CR,San Francisco De Dos Rيos,San Francisco Dos Rios,0.0,31133,31134
+CR,San Isidro De El General,San Isidro Del General,0.0,31138,31139
+CU,Pinar Del Rيo,Pinar del Río,2.76,31217,205018
+CY,Agia Varvara,Ayia Varvara,0.0,31241,31282
+CY,Agios Athanasios,Ayios Athanasios,0.0,31243,31284
+CY,Agios Dometios,ءyios Dométios,0.0,31244,31443
+CY,Agios Nikolaos,Ayios Nikolaos,0.0,31248,31285
+CY,Agios Pavlos,Ayios Pavlos,0.0,31249,31286
+CY,Lefkosa,Lefkosia,0.0,31357,31358
+CY,Limasol,Limassol,0.0,31361,31362
+CY,Latsi,Latsia,0.0,31351,31352
+CY,Ormidhia,Ormidia,0.0,31386,31387
+CZ,Chotycany,Chotysany,0.0,31696,31697
+DE,Ahrensbock,Ahrensbِk,0.0,33757,33760
+DE,Bedesbach,Erdesbach,1.2,34767,37566
+DE,Frickengen,Frickingen,0.0,38144,38148
+DE,Bad Freienwalde,Freienwalde,0.0,34420,38092
+DE,Bad Klosterlausnitz,Klosterlausnitz,0.0,34439,41912
+DE,Bad Liebenwerda,Liebenwerda,0.0,34454,42926
+DE,Friedberg,Friedburg,0.0,38154,38156
+DE,Bad Reichenhall,Reichenhall,0.0,34478,46439
+DE,Johnsdorf,Jonsdorf,0.0,41202,41205
+DE,Jacobsdorf,Jakobsdorf,0.0,41117,41135
+DE,Dietz,Diez,0.0,36654,36658
+DE,Kircheimbolanden,Kirchheimbolanden,0.0,41624,41648
+DE,Ludwigschafen,Ludwigshafen,0.0,43144,43148
+DE,Boeblingen,Bِblingen,0.0,35407,36107
+DE,Boock,Book,0.0,35488,35489
+DE,Bruehl,Brühl,0.0,35802,35837
+DE,Buttstaedt,Buttstنdt,0.0,36014,36015
+DE,Karlsdorf,Karsdorf,0.0,41379,41398
+DE,Calberlah,Kalberlah,0.0,36184,41289
+DE,Cleve,Cleves,0.0,36246,36248
+DE,Cronenberg,Kronenberg,0.0,36299,42154
+DE,Doerverden,Dِrverden,0.0,36742,37019
+DE,Duensen,Dünsen,0.0,36903,36946
+DE,Eilsleben,Eisleben,0.0,37261,37314
+DE,Eitdorf,Eitorf,0.0,37319,37324
+DE,Koenigstein,Kِnigstein,0.0,41965,42365
+DE,Elleben,Elxleben,2.34,37359,37433
+DE,Neubruecke,Neubrücke,0.0,44405,44409
+DE,Gumpershausen,Gumpertshausen,0.0,39281,39282
+DE,Erkenschwick,Oer-erkenschwick,0.0,37592,45301
+DE,Finkenwerder,Finkenwنrder,0.0,37908,37909
+DE,Flensborg,Flensburg,0.0,37967,37968
+DE,Frankfort,Frankfurt,0.0,38038,38039
+DE,Hoerselgau,Hِrselgau,0.0,40422,40928
+DE,Fuchsmuehl,Fuchsmühl,0.0,38242,38243
+DE,Gieben,Gieكen,0.0,38609,38634
+DE,Guest,Güst,0.0,39266,39354
+DE,Grenzhausen,Hِhr-grenzhausen,0.0,38972,40891
+DE,Grevesmuehlen,Grevesmühlen,0.0,38987,38988
+DE,Gruenstadt,Grünstadt,0.0,39184,39216
+DE,Muenden,Münden,0.0,44015,44126
+DE,Oesterdeichstrich,Westerdeichstrich,2.15,45310,50482
+DE,Hemmigen,Hemmingen,0.0,40073,40074
+DE,Weselberg,Zeselberg,1.21,50452,51202
+DE,Hohenwart,Hohenwarth,0.0,40536,40540
+DE,Jueterbog,Jüterbog,0.0,41211,41230
+DE,Kaiserlautern,Kaiserslautern,0.0,41275,41279
+DE,Karben,Okarben,1.86,41368,45370
+DE,Kesseler,Kessler,0.0,41533,41539
+DE,Kirchhundem,Kirchhunden,0.0,41652,41653
+DE,Koplin,Kopplin,0.0,42015,42019
+DE,Mendig,Mending,0.0,43695,43696
+DE,Langballig,Langballigau,2.14,42494,42495
+DE,Leina,Lena,0.0,42758,42803
+DE,Louisenthal,Luisenthal,0.0,43124,43173
+DE,Luebben,Lübben,0.0,43157,43203
+DE,Luedenscheid,Lüdenscheid,0.0,43158,43222
+DE,Mesebach,Miesenbach,0.0,43752,43820
+DE,Markgronningen,Markgrِningen,0.0,43454,43455
+DE,Marquard,Marquardt,0.0,43508,43509
+DE,Muencheberg,Müncheberg,0.0,44014,44111
+DE,Muensingen,Münsingen,0.0,44016,44134
+DE,Muenster,Münster,0.0,44017,44136
+DE,Neuburg An Der Donau,Neuburg-donau,0.0,44415,44416
+DE,Ortenberg,Ortenburg,0.0,45444,45446
+DE,Oster Efkebüll,Wester Efkebüll,1.07,45472,50474
+DE,Rheindahlen,Rheindalen,0.0,46619,46620
+DE,Siegenburg,Sigenburg,0.0,48151,48177
+DE,Stenderup,Stenderupau,1.07,48604,48605
+DE,Westerborstel,ضsterborstel,2.85,50479,51370
+DK,Aalsgaard,Aalsgaarde,0.0,51410,51411
+DK,Allingaabro,Allingهbro,0.0,51439,51441
+DK,Bedsted,Bested,0.0,51487,51495
+DK,Brّndshّj,Brّnshّj,0.0,51581,51584
+DK,Blidstrup,Blistrup,0.0,51522,51523
+DK,Bramming,Bramminge,0.0,51552,51553
+DK,Brّndbyvester,Brّndbyّster,2.09,51577,51578
+DK,Hvessinge,Hvissinge,0.0,51980,51986
+DK,Eskildstrup,Eskilstrup,0.0,51667,51668
+DK,Faarevejle,Fهrevejle,2.13,51675,51736
+DK,Gerlev,Gjerlev,0.0,51758,51775
+DK,Gesing,Gjesing,0.0,51761,51779
+DK,Glesborg,Glوsborg,0.0,51786,51792
+DK,Green,Gren,0.0,51801,51802
+DK,Hovedgaard,Hovedgهrd,0.0,51959,51960
+DK,Hundie,Hundige,0.0,51971,51972
+DK,Kirke Saaby,Kirke Sهby,0.0,52070,52072
+DK,Vester Saaby,Vester Sهby,0.0,52798,52801
+DK,Hِje Taastrup,Hّje Tهstrup,0.0,51993,51999
+DK,Idestrup,Sildestrup,1.85,52016,52467
+DK,Korning,Kvorning,0.0,52111,52129
+DK,Kvistgaard,Kvistgهrd,0.0,52126,52127
+DK,Lekken,Lّkken,0.0,52156,52211
+DK,Mellّse,Melّse,0.0,52233,52234
+DK,Tybjerglille,Tybjوrglille,0.0,52711,52712
+DK,Ugelbّlle,Uggelbّlle,0.0,52727,52729
+DK,Ugerlّse,Uggerlّse,0.0,52728,52730
+DO,Dajabَn,Dajabón,2.13,52950,205164
+DO,Dominica,Dominicana,0.0,52951,52952
+DZ,Birkadem,Birkhadem,0.0,53055,53056
+DZ,Mecheria,Mechria,0.0,53131,53132
+EC,La Manل,La Maná,2.21,53264,205221
+EE,Tallin,Tallinn,0.0,53668,53669
+EE,Tallinn,Tallinna,0.0,53669,53670
+EG,Az Zagazig,Zagazig,2.92,53783,205288
+ES,A Coruٌa,La Coruٌa,0.0,53914,56535
+ES,Alamo,El ءlamo,0.0,53996,55842
+ES,Poliٌل De Jْcar,Poliٌل Del Jْcar,0.0,57875,57876
+ES,Alcocebre,Alcocéber,0.0,54072,54074
+ES,Alcora,L'alcora,0.0,54083,56488
+ES,Castillo Del Romeral,Castillo Romeral,0.0,55334,55335
+ES,Mongat,Montgat,0.0,57248,57288
+ES,Ametlla De Mar,Ametlla Del Mar,0.0,54263,54265
+ES,Arenal,El Arenal,0.0,54359,55747
+ES,Berrَn,El Berrَn,0.0,54728,55752
+ES,Arracَ,S'arracَ,0.0,54416,58235
+ES,S'arraco,S'arracَ,0.0,58234,58235
+ES,Astillero,El Astillero,0.0,54463,55749
+ES,Bellpuig,Belpuig,0.0,54636,54643
+ES,Benicasim,Benicasin,0.0,54674,54675
+ES,Bonillo,El Bonillo,0.0,54786,55753
+ES,Brull,El Brull,0.0,54825,55756
+ES,Burgo De Osma,El Burgo De Osma,0.0,54848,55758
+ES,Busto De Bureba,Soto De Bureba,2.29,54863,58736
+ES,La Requejada,Requejada,0.0,56655,58107
+ES,Felguera,La Felguera,0.0,55959,56546
+ES,Capdapera,Capdepera,0.0,55064,55066
+ES,Caldas De Reves,Caldas De Reyes,0.0,54954,54955
+ES,Puente De San Miguel,Puente San Miguel,0.0,57973,57977
+ES,La Pobla De Claramunt,Pobla De Claramunt,0.0,56632,57863
+ES,Muro De Alcoy,Muro Del Alcoy,0.0,57388,57389
+ES,Espluga,Esplugas,0.0,55908,55911
+ES,Cuevas De Almanzora,Cuevas Del Almanzora,0.0,55658,55663
+ES,El Estrecho,Estrecho,0.0,55782,55936
+ES,El Grove,Grove,0.0,55787,56216
+ES,El Hoyo De Pinares,Hoyo De Pinares,0.0,55790,56343
+ES,El Perellَ,Perellَ,0.0,55806,57765
+ES,El Prat De Llobregat,Prat Del Llobregat,0.0,55812,57938
+ES,El Saler,Saler,0.0,55826,58264
+ES,El Sauzal,Sauzal,0.0,55829,58613
+ES,Figueiredo,Figueiroل,2.75,55974,55975
+ES,Fornell,Fornells,0.0,56013,56014
+ES,Fortanate,Fortanete,0.0,56016,56017
+ES,Frontera,La Frontera,0.0,56037,56554
+ES,Getaria,Guetaria,0.0,56157,56248
+ES,Hospitalet De Llobregat,L'hospitalet De Llobregat,0.0,56339,56490
+ES,Hostalric,Hostalrich,0.0,56340,56341
+ES,L'eliana,La Eliana,0.0,56489,56539
+ES,Vilacolum,Vilamacolum,2.75,59230,59245
+ES,La Puebla De Hيjar,Puebla De Hijar,0.0,56642,57959
+ES,La Puebla De Montalbلn,Puebla De Montalbلn,0.0,56643,57961
+ES,Las Navas Del Marqués,Navas Del Marques,0.0,56759,57453
+ES,Las Ventas De Retamosa,Ventas De Retamosa,0.0,56777,59192
+ES,Madriguera,Madrigueras,0.0,56986,56987
+ES,Masanés,Massanés,0.0,57086,57096
+ES,Medreguer,Pedreguer,0.0,57130,57720
+ES,Monasterio,Monesterio,0.0,57232,57244
+ES,Paterna De La Rivera,Paterna De Rivera,0.0,57705,57706
+ES,Punta Del Hidalgo,Punta Hidalgo,0.0,58012,58013
+ES,Robre,Robres,0.0,58169,58170
+ES,San Agustيn De Guadalix,San Agustيn Del Guadalix,0.0,58293,58294
+ES,San Carlos De La Rلpita,Sant Carlos De La Ràpita,0.0,58311,58469
+ES,San Cugat Del Vallés,Sant Cugat Del Vallès,0.0,58331,58471
+ES,San Pedro Alcلntara,San Pedro De Alcلntara,0.0,58423,58424
+ES,Sant Sadurni D'anoia,Sant Sadurnي D'anoia,0.0,58486,58487
+ES,Valverde De Jْcar,Valverde Del Jْcar,0.0,59161,59165
+ES,Vilasar De Mar,Vilassar De Mar,0.0,59264,59267
+ET,Addis Ababa,Addis Abeba,0.0,59591,59592
+FI,Karja,Karjaa,0.0,60319,60320
+FI,Lampijarvi,Lampsijنrvi,0.0,60799,60802
+FI,Lepplax,Lنpplax,0.0,60879,60989
+FI,Martinkylن,Matinkylن,2.63,61042,61057
+FI,Naarva,Narva,0.0,61187,61193
+FI,Paakila,Paakkila,0.0,61338,61339
+FI,Rukki,Ruukki,0.0,61728,61752
+FI,Suomenjoki,Suonenjoki,0.0,61990,61994
+FI,Vaasa,Vasa,0.0,62263,62308
+FI,Valko,Valkom,0.0,62278,62280
+FI,Viljalahti,Viljolahti,0.0,62381,62383
+FR,Abbans-dessous,Abbans-dessus,1.85,62655,62656
+FR,Lésignan La Cèbe,Lézignan-la-cèbe,0.0,77989,78005
+FR,Allones,Allonnes,0.0,62941,62943
+FR,Altdorf,Altorf,0.0,62965,62975
+FR,Althen-des-paluds,Althen-les-paluds,0.0,62971,62972
+FR,Altviller,Altwiller,0.0,62976,62977
+FR,Amanviller,Amanvillers,0.0,62996,62997
+FR,Amberieux,Ambérieu,0.0,63005,63035
+FR,Ancizes-comps,Les Ancizes-comps,0.0,63093,76649
+FR,Bassussarry,Bassussary,0.0,64477,64478
+FR,Vendin Le Veil,Vendin-le-vieil,0.0,89683,89684
+FR,Arbigieu,Arbignieu,0.0,63317,63318
+FR,Montoir,Montoire,0.0,79908,79910
+FR,Argentière,Argentières,0.0,63417,63419
+FR,Armenonville,Yermenonville,2.45,63459,91065
+FR,Schweighausen,Schweighouse,0.0,87446,87447
+FR,Errouville,Serrouville,2.22,70674,87644
+FR,Auxon-dessous,Auxon-dessus,1.26,63975,63976
+FR,Avesnes-lez-aubert,Avesnes-lès-aubert,0.0,64033,64034
+FR,Le Perreux-sur-marne,Perreux-sur-marne,0.0,76286,81932
+FR,Grand-village,Le Grand Village,0.0,72405,76096
+FR,Vers-sur-selle,Vers-sur-selles,0.0,89854,89855
+FR,Badinière,Badinières,0.0,64147,64148
+FR,Châteauvilain,Châteauvillain,0.0,68431,68432
+FR,Saint-christol-lès-alès,Saint-christol-lèz-alès,0.0,84772,84773
+FR,Le Pré-saint-gervais,Pré Saint Gervais,0.0,76380,82960
+FR,Villeneuve-de-la-rivière,Villeneuve-la-rivière,0.0,90322,90337
+FR,Balbin,Balbins,0.0,64238,64239
+FR,Le Plessis-bouchard,Plessis-bouchard,0.0,76332,82272
+FR,Fief Sauvin,Le Fief-sauvin,0.0,71138,76049
+FR,Cormenier,Le Corménier,0.0,69130,75990
+FR,Le Mesnil-esnard,Mesnil-esnard,0.0,76200,79037
+FR,Berniere,Bernières,0.0,64953,64958
+FR,Mommemheim,Mommenheim,0.0,79360,79361
+FR,Biscarosse,Biscarrosse,0.0,65241,65242
+FR,La Robertsau,Robertsau,0.0,74838,83751
+FR,Essars,Essarts,0.0,70795,70796
+FR,Bougenais,Bouguenais,0.0,65749,65758
+FR,Le Port-marly,Port-marly,0.0,76364,82699
+FR,Neuville-sur-vanne,Neuville-sur-vannes,0.0,80808,80809
+FR,Châne,Chânes,0.0,68355,68356
+FR,Brignogan-plage,Brignogan-plages,0.0,66250,66251
+FR,L'ile Bouchard,خle-bouchard,0.0,73986,91419
+FR,Cratentour,Gratentour,0.0,69564,72464
+FR,Marc-la-tour,Mars-la-tour,0.0,78330,78562
+FR,Bussy-albieu,Bussy-albieux,0.0,66584,66585
+FR,Vic-de Bigorre,Vic-en-bigorre,0.0,89945,89947
+FR,Canéjan,Canéjean,0.0,66959,66960
+FR,Carcasonne,Carcassonne,0.0,66999,67000
+FR,Castelnau-de-montratier,Castelnau-montratier,0.0,67146,67151
+FR,Chalon,Châlons,0.0,67492,68349
+FR,Chalon-sur-saône,Chalons Sur Saône,0.0,67493,67496
+FR,Chambre,Chambres,0.0,67559,67561
+FR,Féterne,Féternes,0.0,71819,71820
+FR,Saint-amande-tallende,Saint-amant-tallende,0.0,84461,84468
+FR,Chanteraine,Chantereine,0.0,67757,67758
+FR,Chapelle-bâton,La-chapelle-bâton,0.0,67786,75070
+FR,Châteauneuf-en Thimerais,Châteauneuf-en-thymerais,0.0,68411,68412
+FR,Le Plessis-robinson,Plessis-robinson,0.0,76337,82274
+FR,Montigny-en-morvan,Montigny-en-morvand,0.0,79812,79813
+FR,Claveiselles,Claveisolles,0.0,68639,68640
+FR,Gennevillers,Gennevilliers,0.0,72007,72008
+FR,Collonge-sous-salève,Collonges-sous-salève,0.0,68815,68820
+FR,Conde-sur-l'escaut,Condé-sur-escaut,0.0,68959,68977
+FR,Musiège,Musièges,0.0,80415,80416
+FR,Coudray-montceaux,Le Coudray-montceaux,0.0,69258,75998
+FR,Couffouleux,Coufouleux,0.0,69267,69269
+FR,Lambres-lez-douai,Lambres-lès-douai,0.0,75339,75340
+FR,Course,Courset,1.86,69431,69433
+FR,Marle,Marles,0.0,78494,78498
+FR,Guébestroff,Guénestroff,1.22,72741,72754
+FR,Lathuile,Lathuille,0.0,75661,75662
+FR,La Chevalerais,La Chevallerais,0.0,74274,74275
+FR,Eymouthiers,Eymoutiers,0.0,70913,70914
+FR,Hallennes-lez-haubourdin,Hallennes-lès-haubourdin,0.0,72846,72847
+FR,Héronchelle,Héronchelles,0.0,73338,73339
+FR,Excideuil,Exideuil,0.0,70890,70892
+FR,Saint-anne-saint-priest,Sainte-anne-saint-priest,0.0,84531,86781
+FR,Fare-les-oliviers,La Fare-les-oliviers,0.0,70965,74382
+FR,Riom-ès-montagne,Riom-ès-montagnes,0.0,83698,83699
+FR,Fenayrols,Féneyrols,0.0,71063,71807
+FR,Hellemes,Hellemmes,0.0,73028,73029
+FR,Fombeauzard,Fonbeauzard,0.0,71307,71309
+FR,Fontaine-chalandray,Fontaine-chalendray,0.0,71334,71335
+FR,Fontaine-en-sologne,Fontaines-en-sologne,0.0,71342,71377
+FR,Garosse,Garrosse,0.0,71925,71931
+FR,Gennetine,Gennetines,0.0,72003,72004
+FR,Mont-bernanchon,Mont-bernenchon,0.0,79484,79485
+FR,Grand Bornand,Le Grand-bornand,0.0,72375,76097
+FR,Grand Bourg,Le Grand-bourg,0.0,72376,76098
+FR,Grand-luce,Le Grand-lucé,0.0,72401,76101
+FR,Waldighofen,Waldighoffen,0.0,90902,90903
+FR,Sauvergny,Sauverny,0.0,87315,87316
+FR,Guilvinec,Le Guilvinec,0.0,72687,76115
+FR,Hagenau,Haguenau,0.0,72826,72833
+FR,Hautes-rivières,Les Hautes-rivières,0.0,72983,76867
+FR,Hendecourt-lès-cagnicourt,Riencourt-lès-cagnicourt,1.86,73038,83643
+FR,Hôpital-camfrout,L'hopital-camfrout,0.0,73348,73978
+FR,Ile D'olonne,L'ile-d'olonne,0.0,73366,73988
+FR,Isle-d'abeau,L'isle-d'abeau,0.0,73440,73993
+FR,Kremlin-bicêtre,Le Kremlin-bicêtre,0.0,73915,76138
+FR,Pont De Buism,Pont-de-buis,0.0,82548,82562
+FR,La Bathie,La Bâtie,0.0,74033,74148
+FR,La Longeville,Longeville,0.0,74610,77568
+FR,Saint-laurent-de Jourde,Saint-laurent-de-jourdes,0.0,85540,85550
+FR,La Ricamarie,La Ricamerie,0.0,74828,74829
+FR,La Roquebrussanne,Roquebrussanne,0.0,74880,83921
+FR,La Villetelle,Villetelle,0.0,75060,90488
+FR,La Wantzenau,Wantzenau,0.0,75069,90924
+FR,Laboissière-en-santere,Laboissière-en-santerre,0.0,75120,75121
+FR,Saint Jean-de Vaulx,Saint-jean-de-vaux,0.0,84365,85389
+FR,Le Petit-quevilly,Petit-quevilly,0.0,76303,81996
+FR,Le Mesnil,Le Ménil,0.0,76193,76251
+FR,Le Mesnil-auzouf,Mesnil-auzouf,0.0,76198,79034
+FR,Le Mesnil-mauger,Mesnil-mauger,0.0,76201,79039
+FR,Le Mont-dore,Mont-dore,0.0,76221,79498
+FR,Le Port-des-barques,Port-des-barques,0.0,76363,82690
+FR,Le Salin-de-giraud,Salin-de-giraud,0.0,76443,86993
+FR,Saint Vincent-de Mercuse,Saint-vincent-de-mercuze,0.0,84408,86670
+FR,Le Valdahon,Valdahon,0.0,76525,89292
+FR,Le Vieux-marché,Vieux-marché,0.0,76555,90038
+FR,Le Villaret,Villaret,0.0,76563,90130
+FR,Lencouacg,Lencouacq,0.0,76612,76613
+FR,Les Roches-prémarie,Roches-prémarie,0.0,77047,83783
+FR,Les Saintes Maries De La Mer,Saintes-maries-de-la-mer,0.0,77063,86944
+FR,Lozane,Lozanne,0.0,77771,77772
+FR,Lézicnan-corbieres,Lézignan-corbières,0.0,78002,78004
+FR,Maire-l'evescault,Mairé-escault,0.0,78121,78127
+FR,Sains-lez-marquion,Sains-lès-marquion,0.0,84327,84329
+FR,Tournebou,Tournebu,0.0,88784,88786
+FR,Marville-moutier-brûlé,Marville-moutiers-brulé,0.0,78648,78649
+FR,Saint-euphrône,Sainte-euphrône,0.0,84964,86821
+FR,Mauve-sur-loire,Mauves-sur-loire,0.0,78789,78792
+FR,Saint-martin-de Melle,Saint-martin-lès-melle,0.0,85806,85885
+FR,Meyzieu,Meyzieux,0.0,79135,79136
+FR,Mialet,Miallet,0.0,79141,79142
+FR,Monfort-sur Meu,Montfort-sur-meu,0.0,79436,79756
+FR,Mont-devant-sassey,Montigny-devant-sassey,2.21,79496,79809
+FR,Montgailhard,Montgaillard,0.0,79760,79762
+FR,Mousseau,Mousseaux,0.0,80275,80276
+FR,Quincieu,Quincieux,0.0,83265,83266
+FR,Strasbourg,Strassbourg,0.0,88099,88100
+FR,Nielles-le-bléquin,Nielles-lès-bléquin,0.0,80873,80875
+FR,Notre-dame-de-comiers,Notre-dame-de-commiers,0.0,81032,81033
+FR,Parcy-et-tigny,Parcy-tigny,0.0,81730,81731
+FR,Pouzol,Pouzols,0.0,82810,82812
+FR,Puisserampion,Puysserampion,0.0,83048,83121
+FR,Pusey,Pusy,2.24,83071,83075
+FR,Pézilla-de-la-rivière,Pézilla-la-rivière,0.0,83191,83192
+FR,Quemper-guézennac,Quemper-guézennec,0.0,83211,83212
+FR,Reipertsviller,Reipertswiller,0.0,83486,83487
+FR,Villerest,Villerêt,0.0,90390,90476
+FR,Romarantin,Romorantin,0.0,83866,83886
+FR,Saint Fageau,Saint-fargeau,0.0,84352,84972
+FR,Saint Helaire-de-chaleons,Saint-hilaire-de-chaléons,0.0,84360,85259
+FR,Saint-auban-sur-l'ouveze,Saint-auban-sur-ouvèze,0.0,84563,84564
+FR,Saint-germain-de-varreville,Saint-martin-de-varreville,1.21,85133,85842
+FR,Saint-géosmes,Saints-geosmes,0.0,85239,86949
+FR,Saint-igeaux,Saint-ygeaux,0.0,85308,86704
+FR,Sorbier,Sorbiers,0.0,87901,87903
+FR,Saint-jean-de-barron,Saint-jean-de-barrou,0.0,85343,85344
+FR,Saint-martial-de-viveyrol,Saint-martial-viveyrol,0.0,85774,85777
+FR,Saint-martin-de-landelle,Saint-martin-de-landelles,0.0,85826,85827
+FR,Saint-paul-les-durance,Saint-paul-lez-durance,0.0,86172,86173
+FR,Saint-pierre-montlimard,Saint-pierre-montlimart,0.0,86276,86277
+FR,Saint-pons,Saint-pont,0.0,86300,86303
+FR,Saint-saturnin-d'apt,Saint-saturnin-lès-apt,0.0,86455,86459
+FR,Sainte-croix-de-volvestre,Sainte-croix-volvestre,0.0,86808,86814
+FR,Sainte-jamme-sur-sarthe,Sainte-jammes-sur-sarthe,0.0,86855,86856
+FR,Thiergeville,Thiétreville,0.0,88494,88527
+FR,Vernou-de-sologne,Vernou-en-sologne,0.0,89820,89821
+FR,Vieux-reng,Vieux-rengt,0.0,90042,90043
+FR,Wormhoudt,Wormhout,0.0,91041,91042
+GB,Faringdon,Farringdon,0.0,94108,94129
+GB,Northwich,Northwick,0.0,96812,96813
+GB,Anthony,Antony,0.0,91615,91617
+GB,Bagillt,Bagilt,0.0,91786,91787
+GB,Barrow Upon Humber,Barrow-on-humber,0.0,91907,91909
+GB,Nottigham,Nottingham,0.0,96829,96831
+GB,Beneden,Benenden,0.0,92030,92032
+GB,Berkhampstead,Berkhamsted,1.31,92051,92052
+GB,Berwick On Tweed,Berwick-upon-tweed,0.0,92062,92063
+GB,Bettws,Betws,0.0,92070,92072
+GB,Ridgewell,Ridgwell,0.0,97391,97393
+GB,Wallsall,Walsall,0.0,98850,98855
+GB,Blyth,Blythe,0.0,92249,92251
+GB,Bolingbroke,Old Bolingbroke,0.0,92272,96867
+GB,Bourn,Bourne,0.0,92324,92325
+GB,Moreton In Marsh,Moreton In The Marsh,0.0,96507,96508
+GB,Bridgewater,Bridgwater,0.0,92467,92469
+GB,Burton Upon Trent,Burton-on-trent,0.0,92673,92674
+GB,Camberley,Camberly,0.0,92743,92744
+GB,Castle Camp,Castle Camps,0.0,92836,92837
+GB,Castle Donington,Castle Donnington,0.0,92839,92840
+GB,East Challow,West Challow,1.15,93847,99014
+GB,Chapel,Chappel,0.0,92905,92911
+GB,Donnington,Dunnington,0.0,93674,93781
+GB,Clunderwen,Clynderwen,0.0,93149,93154
+GB,Combs,Coombs,0.0,93236,93273
+GB,Conway,Conwy,0.0,93263,93264
+GB,Springfield,Springfields,0.0,98082,98085
+GB,Malmesbury,Malmsbury,0.0,96203,96204
+GB,East Cowes,West Cowes,1.86,93850,99020
+GB,Cresswell,Creswell,0.0,93399,93401
+GB,Cymer,Cymmer,0.0,93530,93531
+GB,Dinas Powis,Dinas Powys,0.0,93640,93641
+GB,Hardwick,Hardwicke,0.0,94769,94772
+GB,Upton Upon Severn,Upton-on-severn,0.0,98794,98796
+GB,East Bradenham,West Bradenham,1.13,93840,99006
+GB,East Hanney,West Hanney,1.15,93863,99031
+GB,East Horsley,West Horsley,2.19,93870,99033
+GB,East Kilbride,East Kilbridge,0.0,93874,93875
+GB,East Malling,West Malling,2.18,93881,99039
+GB,East Molesey,West Molesey,1.16,93883,99044
+GB,East Tilbury,West Tilbury,2.31,93892,99055
+GB,East Woodburn,West Woodburn,1.06,93896,99061
+GB,West Bridgeford,West Bridgford,0.0,99007,99008
+GB,Farington,Farrington,0.0,94109,94130
+GB,Halstead,Halsted,0.0,94711,94712
+GB,Porchester,Portchester,0.0,97158,97174
+GB,Middlesborough,Middlesbrough,0.0,96394,96395
+GB,Guildford,Guilford,0.0,94646,94648
+GB,Lee On Solent,Lee-on-the-solent,0.0,95744,95745
+GB,Newcastle Upon Tyne,Newcastle-on-tyne,0.0,96679,96680
+GB,Kearney,Kearny,0.0,95356,95357
+GB,North Killingholme,South Killingholme,2.88,96768,98003
+GB,Kendal,Kendall,0.0,95392,95393
+GB,Kirkton,Kirton,0.0,95594,95602
+GB,Knottingley,Knottingly,0.0,95620,95621
+GB,Ladbroke,Ladbrooke,0.0,95632,95633
+GB,Saint Sampson,Saint Sampsons,0.0,97614,97615
+GB,Llannon,Llanon,0.0,95970,95971
+GB,Warminghall,Worminghall,0.0,98904,99426
+GB,Melborn,Melbourn,0.0,96328,96329
+GB,Morecambe,Morecombe,0.0,96502,96503
+GB,Peterborough,Peterbrough,0.0,97071,97072
+GB,Peterborough,Petersborough,0.0,97071,97077
+GB,Peterbrough,Petersborough,0.0,97072,97077
+GB,Prescot,Prescott,0.0,97214,97215
+GB,Princeton,Princetown,0.0,97234,97235
+GB,Rotherdam,Rotherham,0.0,97487,97489
+GB,Tunbridge Wells,Turnbridge Wells,0.0,98717,98721
+GB,Spital,Spittal,0.0,98075,98077
+GB,Stepps,Steps,0.0,98178,98179
+GB,Stratford On Avon,Stratford-upon-avon,0.0,98280,98281
+GB,Tanderagee,Tandragee,0.0,98419,98420
+GB,Wadsworth,Wadworth,0.0,98825,98826
+GB,Wooton Bassett,Wootton Bassett,0.0,99410,99414
+GD,Saint George,Saint George's,0.0,99543,99544
+GL,Qasigianguit,Qasigiannguit,0.0,99673,99674
+GM,Serekunda,Serrekunda,0.59,99687,99688
+GR,Agrيnio,Agrيnion,0.0,99756,99757
+GR,Alexandroْpoli,Alexandroْpolis,0.0,99774,99775
+GR,Alikarnassَs,Néa Alikarnassَs,1.51,99779,100302
+GR,Argostَli,Argostَlion,0.0,99813,99814
+GR,Athen,Athens,0.0,99836,99837
+GR,Athens,Athénes,0.0,99837,99838
+GR,Patيsia,Patيssia,0.0,100382,100383
+GR,Lلrisa,Lلrissa,0.0,100203,100204
+GR,Ermoْpoli,Ermoْpolis,0.0,99912,99913
+GR,Heraklion,Herلkleion,0.0,99967,99968
+GR,Karpenيsi,Karpenيsion,0.0,100035,100036
+GR,Keratsيni,Keratsيnion,0.0,100055,100056
+GR,Peiraeus,Piraeus,0.0,100386,100413
+GR,Laganل,Laganلs,0.0,100162,100163
+GR,Layinل,Laïnل,0.0,100167,100168
+GR,Neلpoli,Neلpolis,0.0,100295,100297
+GR,Oraiَkastro,Oraiَkastron,0.0,100346,100347
+GR,Siteيa,Sitيa,0.0,100508,100509
+GR,Trيpoli,Trيpolis,0.0,100595,100596
+HK,Ha Kwai Chung,Kwai Chung,0.0,100985,101017
+HK,Cheung Chau,Chung Hau,2.52,100946,100964
+HR,Djurdjevac,Durdevac,0.0,101414,101452
+HR,Donja Lomnica,Gornja Lomnica,2.16,101418,101471
+HR,Draganic,Draganici,0.0,101432,101433
+HR,Sveta Nedelja,Sveta Nedjelja,0.0,101855,101856
+HR,Velica Kopanica,Velika Kopanica,0.0,101894,101898
+HR,Veliko Trgovisce,Veliko Trgoviste,0.0,101899,101900
+HU,Bلtonyterenye,Bátonyterenye,2.53,102197,206881
+ID,Bangkalan,Pangkalan,0.0,103805,104367
+ID,Gadjah,Gajah,1.37,103986,103987
+ID,Jogjakarta,Jogyakarta,0.0,104059,104061
+ID,Jogyakarta,Yogyakarta,0.0,104061,104721
+ID,Kotamobago,Kotamobagu,0.0,104148,104149
+ID,Pandegelang,Pandeglang,0.0,104363,104364
+ID,Makasar,Makassar,0.0,104237,104238
+ID,Pakanbaru,Pekanbaru,0.0,104345,104400
+IE,Baileborough,Bailieborough,0.0,104780,104781
+IE,Carrigtohill,Carrigtwohill,0.0,104979,104980
+IE,Castlerea,Castlereagh,0.0,104998,104999
+IE,Cloghjordan,Cloughjordan,0.0,105028,105049
+IE,Gormanston,Gormanstown,0.0,105245,105246
+IE,Drumkeeran,Drumkeerin,0.0,105144,105145
+IE,Kilfinane,Kilfinnane,0.0,105322,105323
+IE,Middleton,Midleton,0.0,105449,105450
+IE,Monasterevan,Monasterevin,0.0,105465,105466
+IE,Rathmullan,Rathmullen,0.0,105583,105584
+IE,Scariff,Scarriff,0.0,105624,105626
+IL,Aba Hillel,Abba Hillel,0.0,105743,105744
+IL,Kefar Shemu'el,Kefar Shmuel,0.0,105953,105954
+IL,Eilon,Elon,0.0,105834,105839
+IL,Kineret,Kinneret,0.0,105976,105977
+IL,Shave Zion,Shavei Zion,0.0,106183,106184
+IL,Kiryat Malachi,Kiryat-malakhi,0.0,105982,105984
+IL,Kiryat Malachi,Qiryat Malachi,0.0,105982,106116
+IL,Pardes Hanah,Pardes Hanna,0.0,106099,106100
+IL,Pardes Hanna,Pardess Hanna,0.0,106100,106102
+IL,Gannot,Ganot,0.0,105859,105860
+IL,Beit Halevi,Bet Halevi,0.0,105786,105801
+IL,Beit Hanan,Bet Hanan,0.0,105787,105802
+IL,Beit-shemesh,Bet Shemesh,0.0,105794,105806
+IL,Kefar Vitkin,Kfar Vitkin,0.0,105959,105971
+IL,Eilat,Elat,0.0,105833,105838
+IL,Gan Hayim,Gan Hayyim,0.0,105853,105854
+IL,Kefar Malal,Kfar Malal,0.0,105948,105968
+IL,Petah Tiqva,Petah Tiqwa,0.0,106106,106107
+IL,Kiryat Gat,Qiryat Gat,0.0,105980,106115
+IL,Herzlia B,Herzliya B,1.89,105910,105912
+IL,Herzliya,Herzliya B,1.89,105911,105912
+IL,Herzliya,Herzliyya,0.0,105911,105913
+IL,Herzliya B,Herzliyya,1.89,105912,105913
+IL,Ginnosar,Ginosar,0.0,105874,105875
+IL,Rehovot,Rehovoth,0.0,106143,106144
+IL,Rehovot,Rhovot,0.0,106143,106153
+IL,Yinnon,Yinon,0.0,106250,106251
+IL,Kefar Tavor,Kfar Tavor,0.0,105956,105970
+IL,Kiriat Hayim,Kiryat Hayim,0.0,105979,105981
+IL,Mefallsim,Mefalsim,0.0,106009,106010
+IL,Sderot,Sederot,0.0,106173,106176
+IL,Megiddo,Megido,0.0,106012,106013
+IL,Mesilot,Messilot,0.0,106018,106019
+IL,Yavne,Yavneh,0.0,106243,106244
+IL,Nes Ziyona,Nes Ziyyona,0.0,106067,106068
+IL,Nes Ziyona,Ness Ziona,0.0,106067,106070
+IL,Nahariya,Nahariyya,0.0,106052,106053
+IL,Nahashon,Nahshon,0.0,106054,106057
+IL,Rishon Le Zion,Rishon Le Ziyon,0.0,106155,106156
+IL,Rishon Le Zion,Rishon Leziyyon,0.0,106155,106158
+IL,Rishon Le Ziyon,Rishon Letsiyon,0.0,106156,106157
+IL,Rishon Le Ziyon,Rishon Leziyyon,0.0,106156,106158
+IL,Shelomi,Shlomi,0.0,106188,106190
+IN,Ahmadabad,Ahmedabad,0.0,106309,106311
+IN,Ahmadnagar,Ahmednagar,0.0,106310,106312
+IN,Amarnath,Ambarnath,0.0,106339,106343
+IN,Barddhaman,Bardhaman,2.24,106454,206987
+IN,Bhubaneshwar,Bhubaneswar,0.0,106529,106530
+IN,Chickmagalur,Chikmagalur,0.0,106617,106619
+IN,Chittoor,Chittor,0.0,106630,106631
+IN,Nasik,Nashik,2.55,107398,206978
+IN,Edapal,Edappal,0.0,106737,106738
+IN,Hardwar,Haridwar,0.0,106851,106853
+IN,Hisar,Hissar,0.0,106869,106870
+IN,Jayanagar,Jaynagar,0.0,106932,106934
+IN,Jhunjhunu,Jhunjhunun,0.0,106945,106946
+IN,Kanniyakumari,Kanyakumari,0.0,107008,107016
+IN,Karaikkudi,Karaikudi,0.0,107021,107022
+IN,Karkal,Karkala,0.0,107030,107031
+IN,Madura,Madurai,0.0,107195,107196
+IN,Payyannur,Payyanur,0.0,107521,107522
+IN,Pondicherry,Pondichéry,0.0,107559,107560
+IN,Rajapalaiyam,Rajapalayam,0.0,107597,107598
+IN,Shiliguri,Siliguri,0.0,107749,107778
+IN,Shimoga,Shimogga,0.0,107752,107753
+IN,Sholapur,Solapur,0.0,107759,107807
+IN,Siuri,Suri,0.0,107798,107840
+IN,Tadepallegudem,Tadepalligudem,0.0,107842,107843
+IN,Tiruchchirappalli,Tiruchirappalli,0.0,107884,107886
+IN,Tiruppur,Tirupur,0.0,107890,107891
+IN,Visakhapatnam,Vishakhapatnam,0.0,107984,107985
+IQ,Abdulla,Abdullah,0.0,108024,108025
+IQ,Al Karradah,Karrada,0.0,108026,108048
+IQ,Amara,Amarah,2.74,108028,207223
+IQ,An Najaf,Najaf,0.0,108029,108058
+IQ,Bagdad,Baghdad,0.0,108033,108034
+IQ,Diwaniya,Diwaniyah,0.0,108038,108039
+IQ,Sulaimani,Sulaymani,0.0,108068,108071
+IR,Karadj,Karadje,0.0,108438,108439
+IR,Karadj,Karaj,0.0,108438,108441
+IR,Kashmar,Khashmar,0.0,108449,108475
+IR,Mashad,Mashhad,0.0,108541,108542
+IR,Meshgin Shahr,Meshkin Shahr,0.0,108559,108560
+IR,Miandoab,Miyandoab,1.09,108564,108569
+IR,Miandoab,Miyandoab,0.0,108564,108570
+IR,Mianeh,Miyaneh,1.18,108565,108571
+IR,Mianeh,Miyaneh,0.0,108566,108571
+IR,Parsian,Parsiyan,1.81,108632,108633
+IR,Zarin,Zarrin,0.0,108891,108894
+IS,Hveragerdi,Hveragerًi,0.0,108935,108936
+IS,Vopnafjordur,Vopnafjِrًur,0.0,108972,108973
+IT,Aderno,Adernَ,0.0,109035,109036
+IT,Agaro,Agro,0.0,109044,109069
+IT,Agguliaro,Agugliaro,0.0,109050,109073
+IT,Gonnosno,Gonnosnٍ,0.0,112664,112665
+IT,Albisola Marina,Albissola Marina,0.0,109132,109133
+IT,Alessandria,Alessلndria,0.0,109142,109147
+IT,Amica,Mica,0.0,109223,113833
+IT,Melito Di Porto Salvo,Melito Porto Salvo,0.0,113751,113753
+IT,Aquila,L'aquila,0.0,109296,112920
+IT,Araba,Arabba,0.0,109303,109304
+IT,Secli,Seclى,0.0,116971,116972
+IT,Arbatax,ہrbatax,0.0,109310,118491
+IT,Ariano Nel Polesine,Ariano Polesine,0.0,109353,109354
+IT,Mathi,Mati,0.0,113689,113690
+IT,Barzano,Barzanٍ,0.0,109617,109618
+IT,Basico,Basicٍ,0.0,109628,109629
+IT,Besana Brianza,Besana In Brianza,0.0,109736,109737
+IT,Mereto Di Capitolo,Mereto Di Capيtolo,0.0,113789,113790
+IT,Ricco Del Golfo,Riccٍ Del Golfo,0.0,115815,115817
+IT,Brenner,Brennero,0.0,110009,110010
+IT,Concorezzo,Concorrezzo,0.0,111587,111588
+IT,Piovega,Piٍvega,0.0,115236,115270
+IT,Terranova Da Sibari,Terranova Da Sيbari,0.0,117537,117538
+IT,Bucchi,Buchi,0.0,110072,110076
+IT,Olgiate Olona,Solbiate Olona,1.86,114575,117192
+IT,Ca Bianca,Casa Bianca,0.0,110132,110617
+IT,Caira,Cلira,0.0,110163,111831
+IT,Livorn,Livorno,0.0,113247,113248
+IT,Caltanisetta,Caltanissetta,0.0,110220,110221
+IT,Campo San Piero,Camposampiero,0.0,110311,110351
+IT,Canicatti,Canicattى,0.0,110384,110386
+IT,Villa Giulia,Villa Giْlia,0.0,118234,118235
+IT,Capriglia,Capriglio,0.0,110483,110484
+IT,Carbonara,Carbonare,0.0,110506,110510
+IT,San Gervasio,San Gervلsio,0.0,116353,116354
+IT,San Giorgio Ionico,San Giorgio Jonico,0.0,116373,116374
+IT,Montecalvo,Montecalvoli,0.0,114095,114098
+IT,Castellavazzo,Castello Lavazzo,0.0,110900,110920
+IT,Castel D'argile,Castello D'argile,0.0,110815,110915
+IT,Castel San Niccolo,Castel San Niccolٍ,0.0,110845,110846
+IT,Pian Di Sco,Pian Di Scٍ,0.0,115081,115082
+IT,Castelnovo Di Sotto,Castelnuovo Di Sotto,0.0,110933,110946
+IT,Castelnuovo Di Val Di Cecina,Castelnuovo Val Di Cecina,0.0,110947,110953
+IT,Castiglion,Castiglione,0.0,110975,110981
+IT,Tocco Casauria,Tocco Da Casauria,0.0,117597,117598
+IT,Castions Di Strada,Castiٍns Di Strada,0.0,111005,111006
+IT,La Madonnina,Madonnina,0.0,112947,113404
+IT,Cava De' Tirreni,Cava Dei Tirreni,0.0,111037,111038
+IT,Sales,Sلles,0.0,116179,117427
+IT,Ceglie Messapica,Ceglie Messapico,0.0,111095,111096
+IT,Ceglie Messapica,Céglie Messلpica,0.0,111095,111830
+IT,Ceglie Messapico,Céglie Messلpica,0.0,111096,111830
+IT,Cellamare,Cellammare,0.0,111102,111103
+IT,Cesaro,Cesarٍ,0.0,111220,111221
+IT,Chiaramonte,Chiaromonte,0.0,111259,111266
+IT,Chiocciola,Chiَcciola,0.0,111288,111313
+IT,Chiocciola,La Chiocciola,0.0,111288,112930
+IT,Chiopris,Chiَpris,0.0,111291,111314
+IT,Chius,Chiusa,0.0,111300,111301
+IT,Muggio,Muggiٍ,0.0,114359,114360
+IT,Ciro Marina,Cirٍ Marina,0.0,111375,111377
+IT,San Niccolo,San Niccolٍ,0.0,116505,116506
+IT,Colle Di Val D'elsa,Colle Val D'elsa,0.0,111492,111497
+IT,Colombaie,Colombلie,0.0,111544,111549
+IT,Colombara,Colombaro,0.0,111545,111547
+IT,Condro,Condrٍ,0.0,111592,111593
+IT,Cormons,Cormٍns,0.0,111650,111651
+IT,Tramin,Tramيn,0.0,117727,117731
+IT,Placa,Placca,0.0,115271,115273
+IT,La Torretta,Torretta,0.0,112984,117685
+IT,Curon,Curَn,0.0,111815,111818
+IT,Doberdo Del Lago,Doberdٍ Del Lago,0.0,111893,111894
+IT,Domegliara,Domigliara,0.0,111916,111918
+IT,Fabbrica,La Fabbrica,0.0,112002,112938
+IT,Nocera Terinese,Nocera Tirinese,0.0,114471,114472
+IT,Fogliano Redipuglia,Fogliano Redipْglia,0.0,112208,112209
+IT,Forli,Forlى,0.0,112275,112277
+IT,Fosso,Fossٍ,0.0,112321,112325
+IT,Frangart,Frangarto,0.0,112346,112347
+IT,Galtelli,Galtellى,0.0,112455,112456
+IT,Gambolo,Gambolٍ,0.0,112469,112470
+IT,Gargazon,Gargazzone,0.0,112483,112484
+IT,Gassino,Gلssino,0.0,112494,112812
+IT,Genoa,Genova,0.0,112537,112540
+IT,Isili,جsili,0.0,112879,118490
+IT,Gioiosa Ionica,Gioiosa Jonica,0.0,112615,112616
+IT,Giovanni Rotondo,San Giovanni Rotondo,0.0,112619,116395
+IT,Guardia,Guلrdia,0.0,112784,112810
+IT,Guardia Piemontese,Guلrdia Piemontese,0.0,112787,112811
+IT,I Laghetti,Laghetti,0.0,112814,113006
+IT,Incisa In Valdarno,Incisa Val D'arno,0.0,112854,112855
+IT,La Martella,Martella,2.32,112951,113613
+IT,Leini,Leinى,0.0,113139,113140
+IT,Locate Di Triulzi,Locate Triulzi,0.0,113258,113259
+IT,Milan,Milano,0.0,113851,113854
+IT,Mason,Masٍn,0.0,113660,113685
+IT,Serra Ricco,Serra Riccٍ,0.0,117042,117043
+IT,Mogoro,Mٍgoro,0.0,113925,114397
+IT,Sant'agata De' Goti,Sant'agata Dei Goti,0.0,116664,116665
+IT,Molin Del Piano,Molino Del Piano,0.0,113937,113951
+IT,Terranova,Terranuova,0.0,117535,117540
+IT,Mondovi,Mondovى,0.0,113984,113985
+IT,Montalbano Ionico,Montalbano Jonico,0.0,114023,114024
+IT,Staletti,Stalettى,0.0,117335,117336
+IT,Montebello Ionico,Montebello Jonico,0.0,114088,114089
+IT,Ponte San Nicolo,Ponte San Nicolٍ,0.0,115408,115409
+IT,Muggia,Mْggia,0.0,114358,114398
+IT,Triest,Trieste,0.0,117803,117804
+IT,Nardo,Nardٍ,0.0,114409,114410
+IT,Querce,Quercie,0.0,115679,115684
+IT,San Giorgio Di Nogaro,San Giَrgio Di Nogaro,0.0,116369,116415
+IT,Villasimius,Villasimىus,0.0,118326,118327
+IT,Nughedu San Nicolo,Nughedu San Nicolٍ,0.0,114527,114528
+IT,Torricella In Sabina,Torricella Sabina,0.0,117696,117698
+IT,Oslavia,Oslلvia,0.0,114672,114673
+IT,Sonego,Sٍnego,0.0,117223,117431
+IT,Ponte A Egola,Ponte A ةgola,0.0,115378,115383
+IT,Plati,Platى,0.0,115279,115280
+IT,San Elia Fiumerapido,Sant'elia Fiumerapido,0.0,116313,116702
+IT,Pozzaglia Sabina,Pozzaglia Sabino,0.0,115529,115530
+IT,Quartuccio,Quartucciu,0.0,115674,115675
+IT,Sommariva Bosco,Sommariva Del Bosco,0.0,117214,117215
+IT,Redipuglia,Redipْglia,0.0,115761,115762
+IT,Reggio Calabria,Reggio Di Calabria,0.0,115767,115768
+IT,Roccella Ionica,Roccella Jonica,0.0,115966,115967
+IT,Roncaglia,Roncaglie,0.0,116023,116024
+IT,Salici,Sلlici,0.0,116188,117428
+IT,Sammichele Di Bari,San Michele Di Bari,0.0,116226,116490
+IT,San Casciano In Val Di Pesa,San Casciano Val Di Pesa,0.0,116265,116266
+IT,San Giorgio Di Lomellina,San Giorgio Lomellina,0.0,116368,116375
+IT,San Girolamo,San Girَlamo,0.0,116399,116400
+IT,San Michele Mondovi,San Michele Mondovى,0.0,116495,116496
+IT,San Nicolo,San Nicolٍ,0.0,116511,116513
+IT,San Stino Di Livenza,Santo Stino Di Livenza,0.0,116601,116815
+IT,San Vito Sullo Ionio,San Vito Sullo Iَnio,0.0,116633,116634
+IT,Sant'antioco,Sant'antىoco,0.0,116692,116695
+IT,Santa Maria Coghinas,Santa Maria Coghيnas,0.0,116755,116756
+IT,Schiavonea,Schiavonia,0.0,116935,116936
+IT,Senorbi,Senorbى,0.0,117018,117019
+IT,Sestriere,Sestrieres,0.0,117091,117092
+IT,Sestriere,Sestrières,0.0,117091,117093
+IT,Sicili,Sicilى,0.0,117121,117122
+IT,Silius,Silىus,0.0,117139,117150
+IT,Sinnai,Sىnnai,0.0,117159,117429
+IT,Sisini,Sىsini,0.0,117168,117430
+IT,Terlan,Terlano,0.0,117521,117522
+IT,Tertenia,Tertenىa,0.0,117548,117549
+IT,Tortoli,Tortolى,0.0,117708,117709
+IT,Trent,Trento,0.0,117767,117769
+IT,Trucazzano,Truccazzano,0.0,117830,117831
+IT,Venco,Vencٍ,0.0,118073,118074
+IT,Villo,Villٍ,0.0,118347,118352
+IT,Villanova Mondovi,Villanova Mondovى,0.0,118304,118305
+IT,Zerbolo,Zerbolٍ,0.0,118456,118457
+JO,Al Mafraq,Mafraq,0.0,118590,118613
+JP,Abashiri,Abasiri,0.0,118637,118638
+JP,Omori,Oomori,0.0,120525,120545
+JP,Atsugi,Atugi,0.0,118770,118773
+JP,Shimbashi,Shinbashi,0.0,120786,120809
+JP,Takenouchi,Takeuchi,0.0,121060,121067
+JP,Kashiwabara,Kashiwara,0.0,119545,119548
+JP,Hashimoto,Hasimoto,0.0,119057,119059
+JP,Shirogane,Shirokane,0.0,120867,120870
+JP,Kagoshima,Kagosima,0.0,119412,119413
+JP,Shibasaki,Shibazaki,0.0,120757,120762
+JP,Karatsu,Karatu,0.0,119522,119523
+JP,Kashima,Kasima,0.0,119541,119551
+JP,Katsumada,Katsumata,0.0,119575,119576
+JP,Komoto,Omoto,0.0,119770,120526
+JP,Kosaka,Osaka,0.0,119785,120552
+JP,Matsubara,Matubara,0.0,119964,119993
+JP,Matsumoto,Matumoto,0.0,119979,119994
+JP,Shimonoseki,Simonoseki,0.0,120802,120903
+JP,Miyoshi,Miyosi,0.0,120116,120118
+JP,Nagatsuda,Nagatsuta,0.0,120225,120226
+JP,Nihommatsu,Nihonmatsu,0.0,120326,120327
+JP,Tokushima,Tokusima,0.0,121192,121193
+JP,Sakai,Sakaki,0.0,120646,120652
+JP,Senju,Senjyu,0.0,120738,120739
+JP,Shibata,Sibata,0.0,120758,120898
+JP,Shibaura,Sibaura,0.0,120760,120899
+JP,Shico,Shio,0.0,120770,120834
+JP,Shimabara,Simabara,0.0,120781,120900
+JP,Shimasaki,Shimazaki,0.0,120784,120785
+JP,Shimizu,Simizu,0.0,120787,120901
+JP,Shimminato,Shinminato,0.0,120790,120824
+JP,Shimodate,Simodate,0.0,120795,120902
+JP,Shizuoka,Sizuoka,0.0,120883,120905
+JP,Takahashi,Takahasi,0.0,121009,121010
+JP,Takatsuki,Takatuki,0.0,121052,121054
+KE,Mombasa,Mombassa,0.0,121618,121619
+KH,Phnom Penh,Phnum Pénh,0.0,121694,121695
+KR,Chengju,Cheongju,0.0,121784,121788
+KR,Cheongju,Cheonju,0.0,121788,121790
+KR,Cheongju,Chongju,0.0,121788,121814
+KR,Cheonan,Chonan,0.0,121786,121811
+KR,Chuncheon,Chunchon,0.0,121828,121829
+KR,Chungam,Chungnam,0.0,121830,121840
+KR,Euijeongbu,Uijongbu,0.0,121857,122511
+KR,Gangneung,Kangneung,0.0,121860,121999
+KR,Kangneung,Kangnung,0.0,121999,122000
+KR,Gwangyang,Kwangyang,0.0,121871,122070
+KR,Heunghae,Hunghae,0.0,121922,121937
+KR,Shiji,Siji,0.0,122325,122343
+KR,Incheon,Inchon,0.0,121975,121976
+KR,Mansan,Masan,0.0,122089,122093
+KR,Pyongchon,Pyongchonni,0.0,122242,122243
+KR,Seosan,Sosan,0.0,122322,122432
+KR,Suncheon,Sunchon,0.0,122445,122446
+KW,Al Farwaniyah,Farwaniah,0.0,122617,122636
+KW,Khaitan,Khitan,0.0,122644,122645
+KW,Ahmad,Ahmadi,0.0,122612,122613
+KW,Ahmad,Al Ahmadi,0.0,122612,122614
+KW,Ahmadi,Al Ahmadi,0.0,122613,122614
+KW,Al-fahaheel,Fahaheel,0.0,122625,122634
+KW,Al Jahrah,Jahrah,0.0,122619,122641
+KW,Al Shuwaikh,Shuwaikh,0.0,122623,122658
+KW,Fintas,Fintass,0.0,122637,122638
+KW,Dasma,Dasmah,0.0,122630,122631
+KW,Salmiya,Salmiyah,0.0,122651,122652
+KZ,Aktubinsk,Aktyubinsk,0.0,122696,122697
+KZ,Panfilov,Panfilova,0.0,122987,122988
+KZ,Chapaev,Chapayev,0.0,122788,122790
+KZ,Ereymentau,Ermentau,0.0,122818,122819
+KZ,Kapchagai,Kapchagay,0.0,122849,122850
+KZ,Kokchetau,Kokchetav,0.0,122897,122898
+KZ,Kokchetau,Kokshetau,0.0,122897,122902
+KZ,Kyzylorda,Kzyl-orda,0.0,122936,122938
+KZ,Mialy,Miyaly,0.0,122962,122963
+KZ,Molodezhnoe,Molodezhnoye,0.0,122966,122967
+KZ,Turkestan,Türkistan,0.0,123110,123111
+KZ,Uzunagash,Uzynagash,0.0,123123,123124
+KZ,Ziryanovsk,Zyryanovsk,0.0,123168,123169
+LB,Aaley,Aley,0.0,123182,123193
+LB,Achrafie,Achrafieh,0.0,123183,123184
+LB,Chiah,Chiyâh,0.0,123231,123232
+LB,Baalbeck,Baalbek,0.0,123205,123206
+LB,Broummâna,Brummana,0.0,123220,123221
+LI,Schaan,Schan,0.0,123304,123306
+LK,Ampara,Amparai,0.0,123320,123321
+LK,Wathupitiwala,Watupitiwala,0.0,123575,123577
+LK,Mount Lavania,Mount Lavinia,0.0,123504,123505
+LK,Nugegoda,Nugeoda,0.0,123516,123517
+LK,Katunayaka,Katunayake,0.0,123438,123439
+LT,Akmene,Akmenes,0.0,123612,123613
+LT,Alytaus,Alytus,0.0,123615,123616
+LT,Kelme,Kelmes,0.0,123677,123678
+LT,Kretinga,Kretingale,0.0,123684,123685
+LT,Mariampoles,Marijampole,0.0,123704,123705
+LT,Plunge,Plunges,0.0,123743,123744
+LT,Taurage,Taurages,0.0,123800,123801
+LT,Ukmerge,Ukmerges,0.0,123812,123813
+LU,Mertzig,Merzig,0.0,124085,124086
+LV,Adazhi,Adazi,0.0,124240,124241
+LV,Elgava,Jelgava,0.0,124310,124344
+LV,Jekabpils,Yekabpils,0.0,124343,124571
+LV,Jurkalne,Jurkalnes,0.0,124347,124348
+LV,Katlakalna,Katlakalns,0.0,124360,124361
+LV,Kuldiga,Kuldigas,0.0,124376,124377
+LV,Laidze,Laidzes,0.0,124379,124380
+LV,Nereta,Neretas,0.0,124431,124432
+LV,Vaidava,Vaidavas,0.0,124542,124543
+LV,Valmiera,Valmieras,0.0,124551,124552
+MA,Aïn El Harrouda,Aïn Harrouda,0.0,124613,124614
+MA,Marrakech,Marrakesh,0.0,124693,124694
+MA,Mohammadia,Mohammedia,0.0,124699,124700
+MA,Skhirat,Skhirate,0.0,124745,124746
+MA,Tanger,Tangier,0.0,124752,124753
+MD,Dnestrovsc,Dnestrovsk,0.0,124809,124810
+ME,Zagrada,Zgrada,1.62,124914,124917
+MN,Orhon,Orkhon,0.0,125059,125060
+MQ,Lamentin,Le Lamentin,0.0,125089,125094
+MQ,Anses D'arlet,Les Anses D'arlet,0.0,125075,125101
+MQ,Le Prêcheur,Prêcheur,0.0,125098,125109
+MT,Birzebbuga,Birzebbugia,0.0,125138,125139
+MT,Valetta,Valletta,0.0,125196,125197
+MT,Marsa Scala,Marsaskala,0.0,125161,125163
+MX,Atzcapotzalco,Azcapotzalco,0.0,125535,125552
+MX,Esperanza,Esperança,0.0,126002,126004
+MX,San Cristَbal De Las Casas,San Cristَbal Las Casas,0.0,126791,126792
+MX,San Miguel Allende,San Miguel De Allende,0.0,126868,126869
+MX,Santa Marيa Del Oro,Santa María del Oro,2.14,126927,210215
+MY,Alor Setar,Alor Star,0.0,127459,127460
+MY,Ulu Kelang,Ulu Klang,0.0,127950,127951
+MY,Baligian,Balingian,0.0,127476,127479
+MY,Johor,Johore,0.0,127586,127589
+MY,Johor Baharu,Johor Bahru,0.0,127587,127588
+MY,Batu Feringgi,Batu Ferringhi,0.0,127494,127495
+MY,Gerik,Grik,0.0,127562,127565
+MY,Kelang,Klang,0.0,127664,127677
+MY,Nibong Tebal,Nibung Tebal,0.0,127762,127763
+MY,Pasir Puteh,Pasir Putih,0.0,127782,127783
+MY,Pelabohan Klang,Pelabuhan Klang,0.0,127790,127791
+MY,Sekudai,Skudai,0.0,127851,127890
+MY,Sungai Buloh,Sungai Buluh,0.0,127897,127898
+MY,Tasek Gelugor,Tasek Glugor,0.0,127932,127933
+MY,Telok Panglima Garang,Teluk Panglima Garang,0.0,127936,127938
+NG,Alimosho,Alimoso,0.0,128080,128081
+NG,Shomolu,Somolu,0.0,128311,128313
+NG,Illorin,Ilorin,0.0,128191,128193
+NG,Ogbomosho,Ogbomoso,0.0,128265,128266
+NG,Oshogbo,Osogbo,0.0,128290,128291
+NL,Ter Heijde,Terheiden,0.0,131257,131264
+NL,'t Harde,Harde,0.0,128404,129537
+NL,'t Veld,Veld,0.0,128405,131411
+NL,'t Waar,Waar,0.0,128407,131530
+NL,De Langstraat,Langstraat,0.0,128976,130083
+NL,Almelo,Almeloo,0.0,128468,128469
+NL,Arnheim,Arnhem,0.0,128526,128527
+NL,Midsland,Midslân,0.0,130333,130334
+NL,Huisen,Huissen,0.0,129824,129825
+NL,Baarlo,Baarloo,0.0,128559,128561
+NL,De Burg,Den Burg,0.0,128932,129048
+NL,Meersen,Meerssen,0.0,130293,130294
+NL,Bentem,Benthem,0.0,128648,128650
+NL,Hogeveen,Hoogeveen,0.0,129741,129782
+NL,Sijbrandahuis,Sybrandahuis,0.0,131073,131240
+NL,Ijselmonde,Ijsselmonde,0.0,129852,129854
+NL,Stad Aan 't Haringvliet,Stad Aan Het Haringvliet,0.0,131165,131166
+NL,Borsele,Borssele,0.0,128773,128774
+NL,Sibrandaburen,Sijbrandaburen,0.0,131066,131072
+NL,Maarsen,Maarssen,0.0,130223,130224
+NL,Brunssum,Brunsum,0.0,128843,128844
+NL,Haelen,Halen,0.0,129511,129515
+NL,Sint Maartensbrug,Sint Maartensvlotbrug,1.12,131093,131095
+NL,Wouwsche Plantage,Wouwse-plantage,0.0,131765,131766
+NL,Maarheeze,Maarheze,0.0,130219,130220
+NL,Heilo,Heiloo,0.0,129620,129621
+NL,Hoofddorp,Hoofdorp,0.0,129765,129766
+NL,Maanen,Manen,0.0,130218,130249
+NL,Oegstgeest,Oestgeest,0.0,130581,130584
+NL,Dinter,Dinther,0.0,129093,129094
+NL,Groeneveld,Groenveld,0.0,129470,129475
+NL,Eeten,Eethen,0.0,129208,129209
+NL,Eeten,Eten,0.0,129208,129297
+NL,Gendt,Gent,0.0,129393,129397
+NL,Siegerswolde,Siegerswoude,0.0,131069,131070
+NL,Nuenen,Nunen,0.0,130563,130567
+NL,Giesen,Giessen,0.0,129411,129412
+NL,Nieuwerkerk Aan Den Ijssel,Nieuwerkerk Aan Den Yssel,0.0,130481,130482
+NL,Grollo,Grolloo,0.0,129480,129481
+NL,Harskamp,Hartskamp,0.0,129555,129557
+NL,Otterlo,Otterloo,0.0,130707,130708
+NL,Varseveld,Varsseveld,0.0,131386,131388
+NL,Nijehaske,Nijhaske,0.0,130509,130516
+NL,Hengeveld,Hengevelde,0.0,129655,129656
+NL,Winsen,Winssen,0.0,131713,131714
+NL,Terheden,Terheiden,0.0,131262,131263
+NL,Terheden,Terheijden,0.0,131262,131265
+NL,Terheiden,Terheijden,0.0,131263,131265
+NL,Kapelbrug,Kapellebrug,0.0,129906,129908
+NL,Thorn,Torn,0.0,131283,131318
+NL,Ijselstein,Ijsselstein,0.0,129853,129856
+NL,Wieuwerd,Wiewerd,0.0,131672,131673
+NL,Leeuwarden,Leewarden,0.0,130104,130108
+NL,Lintelo,Linteloo,0.0,130166,130167
+NL,Mechelen,Megchelen,0.0,130281,130298
+NL,Melick,Melik,0.0,130302,130303
+NL,Moleneind,Molenend,0.0,130365,130366
+NL,Rijsen,Rijssen,0.0,130913,130917
+NL,Strien,Strijen,0.0,131219,131221
+NL,Opeinde,Opende,0.0,130683,130684
+NL,Rhoon,Roon,0.0,130894,130946
+NL,Putte,Putten,0.0,130851,130852
+NL,Roosendaal,Rosendaal,0.0,130948,130952
+NL,Rosendaal,Rozendaal,0.0,130952,130969
+NL,Uchelen,Ugchelen,0.0,131345,131350
+NL,Veenendaal,Venendaal,0.0,131394,131431
+NL,Veere,Vere,0.0,131407,131436
+NL,Warffum,Warfum,0.0,131561,131564
+NL,Zorgvlied,Zorgvliet,0.0,131829,131830
+NO,Nevlunghamn,Nevlunghavn,0.0,133389,133390
+NO,Rosland,Rossland,0.0,133589,133592
+NO,Allmenningen,Almenningen,0.0,131935,131938
+NO,Bjerkvik,Bjّrkvik,0.0,132054,132068
+NO,Hageland,Hagland,0.0,132586,132590
+NO,Porsgrund,Porsgrunn,0.0,133505,133506
+NO,Brennaasen,Brennهsen,0.0,132136,132139
+NO,Buvik,Buvika,0.0,132167,132169
+NO,Evenskjer,Evenskjوr,0.0,132315,132316
+NO,Fjertoft,Fjّrtoft,0.0,132381,132386
+NO,Gaarder,Garder,0.0,132475,132486
+NO,Stangaland,Stangeland,0.0,133892,133895
+NO,Heldal,Helldal,0.0,132677,132684
+NO,Hellandsjِ,Hellandsjّen,0.0,132682,132683
+NO,Herand,Herland,0.0,132709,132714
+NO,Hestvik,Hestvika,0.0,132726,132727
+NO,Hjellnes,Hjellnوs,0.0,132739,132740
+NO,Hjellset,Hjelset,0.0,132741,132747
+NO,Hvitstein,Hvitsten,0.0,132832,132833
+NO,Kyrkseterّra,Kyrksوterّra,0.0,133069,133070
+NO,Laukslet,Lauksletta,0.0,133110,133111
+NO,Lِiten,Lّten,0.0,133216,133229
+NO,Trondheim,Trondhjem,0.0,134130,134131
+NO,Nersnes,Nوrsnes,0.0,133367,133445
+NO,Nordheimsund,Norheimsund,0.0,133416,133430
+NO,Opdal,Oppdal,0.0,133474,133476
+NO,Oppsal,Opsal,0.0,133483,133484
+NO,Sandnes,Sannes,0.0,133670,133690
+NO,Sandsّy,Sandِy,0.0,133676,133689
+NO,Sandvik,Sandvika,0.0,133682,133683
+NO,Sellebak,Sellebakk,0.0,133709,133710
+NO,Sundal,Sunndal,0.0,133991,133998
+NO,Sِrgaard,Sّrgard,0.0,134035,134048
+NO,Tjongsfjord,Tjongsfjorden,0.0,134088,134089
+NO,ضvergaard,طvergard,0.0,134381,134405
+NP,Bhairahawa,Bhairawa,0.0,134428,134429
+NZ,Arthur Pass,Arthur's Pass,0.0,134467,134468
+NZ,Takaanini,Takanini,0.0,134825,134827
+OM,Mutrah,Muttrah,0.0,134968,134969
+PA,Chorrera,La Chorrera,0.0,135028,135058
+PE,Azلngaro,Azángaro,2.24,135159,211589
+PE,Juanjuي,Juanjuí,2.62,135253,211582
+PE,San Martيn De Porras,San Martيn De Porres,0.0,135360,135361
+PH,Abella,Bella,0.0,135473,135716
+PH,Tagig,Taguig,0.0,137110,137115
+PH,Concepcion,Conception,0.0,135959,135960
+PH,Muntinglupa,Muntinlupa,0.0,136583,136584
+PK,Shekhupura,Sheikhupura,2.12,137453,212027
+PL,Bestwina,Bestwinka,0.0,137646,137647
+PL,Kamienica,Kamienice,0.0,139698,139703
+PL,Bronowo Kmiecie A,Bronowo Kmiecie B,1.85,137965,137966
+PL,Czestkow,Czestkow B,1.15,138442,138443
+PL,Darlowko,Darlowo,2.84,138517,138518
+PL,Dziemiany,Dziemiony,0.0,138753,138756
+PL,Gnezno,Gniezno,0.0,138966,138980
+PL,Koszarawa,Koszarowa,0.0,140161,140162
+PL,Huta Stara A,Huta Stara B,2.18,139358,139359
+PL,Karwienskie Blota,Karwienskie Bloto,0.0,139781,139782
+PL,Kempa,Kepa,0.0,139824,139825
+PL,Krempna,Krepna,0.0,140282,140285
+PL,Kuznia Raciborska,Kuznica Raciborska,0.0,140474,140481
+PL,Miedzyrzecze Dolne,Miedzyrzecze Gorne,2.21,141154,141155
+PL,Macinowice,Marcinowice,0.0,140954,141033
+PL,Malaszewice,Malaszewicze,0.0,140988,140989
+PL,Michorzewko,Michorzewo,2.18,141119,141120
+PL,Modlnica,Modlniczka,1.85,141281,141282
+PL,Niemcz,Niemcza,0.0,141483,141485
+PL,Ostrَw Mazowiecka,Ostrَw Mazowiecki,0.0,141866,141867
+PL,Strzelinko,Strzelino,2.15,143517,143518
+PL,Wierzchowiska,Wierzchowisko,0.0,144242,144243
+PL,Trzemesnia,Trzemiesnia,0.0,143922,143925
+PL,Wierzbica,Wierzbnica,0.0,144224,144231
+PL,Zaborze,Zabrze,0.0,144571,144577
+PL,Zelechlin,Zelechlinek,2.18,144774,144775
+PT,Arada,Aradas,2.33,145317,145318
+PT,Marco De Canaveses,Marco De Canavezes,0.0,146020,146021
+PT,Oporto,Porto,0.0,146191,146321
+QA,Al Wakrah,Wakra,0.0,146881,146888
+QA,Al Wakrah,Wakrah,0.0,146881,146889
+QA,Wakra,Wakrah,0.0,146888,146889
+RE,La Plaine Des Palmistes,Plaine Des Palmistes,0.0,146908,146921
+RE,L'ةtang-salé,ةtang-salé,0.0,146903,146944
+RO,Târgu,Târgul,0.0,148999,149004
+RO,Bogdan,Bogdand,0.0,147173,147177
+RO,Bucarest,Bucharest,0.0,147253,147255
+RO,Buhus,Buhusi,0.0,147273,147274
+RO,Râmnicu Vâlcea,Râmnicul Vâlcea,0.0,148616,148617
+RO,Câmpineanca,Cîmpineanca,2.26,147590,147598
+RO,Feleac,Feleacu,0.0,147740,147741
+RO,Histria,Istria,0.0,147935,148002
+RO,Matei,Mateiu,0.0,148169,148170
+RO,Odorheiu Secuiesc,Odorheiul Secuiesc,0.0,148320,148321
+RO,Roseti,Rosetti,0.0,148589,148590
+RO,Rosiori De Vede,Rosiorii De Vede,0.0,148597,148598
+RO,Sfântu-gheorghe,Sfîntu Gheorghe,0.0,148733,148736
+RO,Sfântu Gheorghe,Sfîntu Gheorghe,0.0,148731,148735
+RO,Tamas,Tamasi,0.0,148882,148884
+RO,Targoviste,Tirgoviste,0.0,148893,148948
+RO,Târgu-frumos,Tîrgu Frumos,0.0,149003,149008
+RO,Vânju-mare,Vînju Mare,0.0,149161,149167
+RS,Belgrad,Belgrade,0.0,149230,149231
+RS,Indija,Indjija,0.0,149299,149300
+RS,Mitrovic,Mitrovica,1.63,149378,149379
+RU,Akademicheskaya,Akademicheskiy,1.45,149567,149568
+RU,Archangel,Archangelsk,0.0,149665,149666
+RU,Archangelsk,Arkhangelsk,0.0,149666,149675
+RU,Arkhangelskoe,Arkhangelskoye,0.0,149676,149677
+RU,Saint Petersburg,Sankt Petersburg,0.0,152228,152254
+RU,Saint Petersburg,Sankt-peterburg,0.0,152228,152255
+RU,Sankt Petersburg,Sankt-peterburg,0.0,152254,152255
+RU,Bogdanov,Bogdanova,1.8,149882,149883
+RU,Cheliabinsk,Chelyabinsk,0.0,150017,150019
+RU,Elabuga,Yelabuga,0.0,150221,153181
+RU,Elizovo,Yelizovo,0.0,150230,153183
+RU,Nizhni Novgorod,Nizhniy Novgorod,0.0,151557,151560
+RU,Gribanov,Gribanovka,0.0,150379,150380
+RU,Gromov,Gromova,0.0,150389,150390
+RU,Grozny,Groznyi,0.0,150392,150393
+RU,Nahodka,Nakhodka,0.0,151463,151465
+RU,Nizhnii Tagil,Nizhniy Tagil,0.0,151558,151561
+RU,Novocherkask,Novocherkassk,0.0,151599,151600
+RU,Novorossiisk,Novorossisk,0.0,151623,151624
+RU,Novorossiisk,Novorossiysk,0.0,151623,151625
+RU,Novorossisk,Novorossiysk,0.0,151624,151625
+RU,Otradny,Otradnyy,0.0,151742,151743
+RU,Pervouralsk,Pervouralskiy,0.0,151839,151840
+RU,Prechistenka,Prechistenskaya,0.0,151986,151987
+RU,Ramenskoe,Ramenskoye,0.0,152074,152075
+RU,Solnechnogorsk,Solnechnogorski,0.0,152516,152517
+RU,Solnechnogorsk,Solnechnogorskiy,0.0,152516,152518
+RU,Solnechnogorski,Solnechnogorskiy,0.0,152517,152518
+RU,Stary Oskol,Staryy Oskol,0.0,152588,152590
+RU,Syktyvkar,Syktywkar,0.0,152678,152679
+RU,Valentin,Valentina,0.0,152955,152956
+RU,Volokolamsk,Volokolamskiy,2.23,153071,153072
+RU,Zheleznodorozhny,Zheleznodorozhnyy,0.0,153271,153272
+SA,Ad Dammam,Dammam,0.0,153351,153370
+SA,Al Khobar,Khobar,0.0,153357,153394
+SA,Al Madina,Al Madinah,0.0,153359,153360
+SA,Al Qatif,Qatif,0.0,153361,153404
+SA,Khamis Mushait,Khamis Mushayt,0.0,153392,153393
+SA,Riyad,Riyadh,0.0,153410,153411
+SA,Tabouk,Tabuk,0.0,153420,153421
+SA,Yamama,Yamamah,0.0,153425,153426
+SE,Barkaby,Barkarby,0.0,153615,153616
+SE,Brusaholm,Bruzaholm,0.0,153936,153937
+SE,Enebyberg,Enebybergs,0.0,154227,154228
+SE,Uppsala,Upsala,1.86,157811,157814
+SE,Uppsala,Upsala,0.0,157812,157814
+SE,England,ؤngland,0.0,154230,158193
+SE,Nohlvik,Nolvik,1.35,156318,156322
+SE,Helsingborg,Hنlsingborg,0.0,154955,155157
+SE,Hهkenنs,Hهknنs,1.85,155198,155199
+SE,Vellinge,Vنllinge,0.0,157897,158023
+SE,Lavsjِ,Lavsjِn,0.0,155811,155812
+SE,Norrtelje,Norrtنlje,0.0,156402,156404
+SE,Overtorne,ضvertorneه,0.0,156543,158485
+SE,Sundbyberg,Sundyberg,0.0,157333,157339
+SE,Uplands Vنsby,Upplands-vنsby,0.0,157803,157809
+SE,Valhalla,Vallhalla,0.0,157831,157846
+SE,Vegby,Vنgby,0.0,157888,158015
+SE,Vنstra Derome,ضstra Derome,2.11,158078,158450
+SE,Vنstra Genastorp,ضstra Genastorp,1.03,158080,158452
+SE,Vنstra Vemmenhِg,ضstra Vemmenhِg,2.1,158092,158474
+SE,Vنstra ضskevik,ضstra ضskevik,0.94,158095,158476
+SE,إmotfors,إmotsfors,0.0,158255,158256
+SE,ضfverklinten,ضverklinten,0.0,158328,158482
+SG,Jurong East,Jurong West,2.07,158518,158520
+SI,Rogasevci,Rogasovci,0.0,158931,158933
+SK,Divina,Divinka,1.86,159257,159258
+SY,Latakia,Lattakia,0.0,160351,160352
+SZ,Matsapa,Matsapha,0.0,160371,160372
+TH,Ayuthaya,Ayutthaya,0.0,160399,160400
+TH,Bangkok,Bankok,0.0,160431,160433
+TH,Chantaburi,Chanthaburi,0.0,160447,160448
+TH,Chiang Mai,Chiengmai,0.0,160452,160454
+TH,Chumphon,Chumpon,0.0,160463,160464
+TH,Kathu,Katu,1.84,160482,160483
+TH,Nakhon Ratchasima,Nakhonratsima,0.0,160547,160550
+TH,Phitsanulok,Pitsanulok,0.0,160593,160602
+TH,Mukdahan,Mukdaharn,0.0,160540,160541
+TH,Phichit,Pichit,0.0,160591,160601
+TH,Phra Khanong,Prakanong,0.0,160596,160606
+TH,Phrae,Prae,0.0,160598,160605
+TH,Phuket,Puket,0.0,160600,160609
+TH,Si Racha,Sriracha,0.0,160643,160652
+TH,Si Sa Ket,Srisaket,0.0,160644,160653
+TH,Songkhla,Songkla,0.0,160649,160650
+TH,Thung Song,Tungsong,0.0,160673,160677
+TM,Asgabat,Ashgabat,0.0,160719,160720
+TN,Goulette,La Goulette,0.0,160764,160792
+TN,Nabeul,Nabul,0.0,160824,160825
+TR,Dِrtyol,Dörtyol,2.42,161430,214366
+TR,Kizicahamam,Kizilcahamam,0.0,161928,161930
+TR,ـzümlü,Üzümlü,2.8,162659,214613
+TT,Princes Town,Princess Town,0.0,162735,162736
+TZ,Dar Es Salaam,Dar Es Salam,0.0,162987,162988
+UA,Cherkassy,Cherkasy,0.0,163133,163134
+UA,Chernobyl,Chornobyl,0.0,163138,163152
+UA,Dimitrov,Dimitrova,0.0,163174,163175
+UA,Dnepropetrovsk,Dnepropetrowsk,0.0,163181,163182
+UA,Dnepropetrovsk,Dniepropetrovsk,0.0,163181,163183
+UA,Dnepropetrovsk,Dnipropetrovsk,0.0,163181,163185
+UA,Dnepropetrowsk,Dniepropetrovsk,0.0,163182,163183
+UA,Dniepropetrovsk,Dnipropetrovsk,0.0,163183,163185
+UA,Feodosia,Feodosiya,0.0,163208,163209
+UA,Izmail,Izmayil,0.0,163263,163264
+UA,Kirovograd,Kirovohrad,0.0,163305,163306
+UA,Kremenchug,Kremenchuk,0.0,163366,163367
+UA,Lugansk,Luganske,0.0,163417,163420
+UA,Mukacheve,Mukachevo,0.0,163481,163482
+UA,Pervomaisk,Pervomaysk,0.0,163582,163583
+UA,Sebastopol,Sevastopol,0.0,163674,163683
+UA,Svetlovodsk,Svitlovodsk,0.0,163759,163760
+UA,Tsyurupinsk,Tsyurupynsk,0.0,163794,163795
+UA,Vyshgorod,Vyshhorod,0.0,163858,163859
+UA,Zdolbuniv,Zdolbunov,0.0,163894,163895
+US,Bainbrdge,Bainbridge,0.0,165756,165759
+US,New Town,Newton,2.55,187105,187384
+US,New Town,Newton,2.59,187105,187385
+US,Brinson,Brinsonb,0.0,167830,167832
+UY,Paso De Carrasco,Paso Carrasco,2.48,200917,215033
+UY,Pan De Azْcar,Pan de Azúcar,2.81,200915,215041
+UZ,Navoi,Navoiy,0.0,200975,200976
+UZ,Samarkand,Samarqand,0.0,200982,200983
+VE,Ciudad Bolيvar,Ciudad Bolívar,2.17,201106,215210
+VN,Buon Ma Thuot,Buon Me Thuot,0.0,201550,201551
+ZA,Kuils River,Kuilsrivier,0.0,202302,202303
+ZA,Fairland,Fairlands,0.0,202125,202126
+ZA,Riebeek West,Riebeek-wes,0.0,202540,202541
+ZA,Riversdal,Riversdale,0.0,202544,202545
+ZA,Trichard,Trichardt,0.0,202659,202660
+BA,Dubrave Gornje,Dubrave Donje,2.88,203994,204040
+BA,Donji Kamengrad,Gornji Kamengrad,2.19,204031,204134
+GE,Kveda-Meskheti,Zeda-Meskheti,2.36,206000,206018
+IR,Viduj,Viduja,2.47,207956,208203
+SY,Al Mulayhah al Gharbiyah,Al Mulayhah ash Sharqiyah,2.13,213944,213979
